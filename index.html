@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Digital Fortune Teller</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Twinkling background stars -->
+  <div id="stars" class="stars" aria-hidden="true"></div>
+
+  <main class="fortune-container">
+
+    <!-- Decorative corners -->
+    <span class="corner top-left">✦</span>
+    <span class="corner top-right">☾</span>
+    <span class="corner bottom-left">✧</span>
+    <span class="corner bottom-right">✦</span>
+
+    <!-- Header -->
+    <header class="header">
+
+      <div class="small-stars">✦ ☾ ✧ ☽ ✦</div>
+
+      <h1>Digital Fortune Teller</h1>
+
+      <p class="subtitle">
+        Your future is waiting to be revealed...
+      </p>
+
+    </header>
+
+    <!-- Crystal Ball -->
+    <div class="crystal-area">
+
+      <div
+        id="crystal-ball"
+        class="crystal-ball"
+        aria-hidden="true"
+      >
+        🔮
+      </div>
+
+      <p class="crystal-caption">
+        ✧ The universe is listening ✧
+      </p>
+
+    </div>
+
+    <!-- Question Form -->
+    <section class="question-section">
+
+      <h2>Ask the Universe a Question</h2>
+
+      <label for="question" class="input-label">
+        What would you like to know?
+      </label>
+
+      <input
+        type="text"
+        id="question"
+        placeholder="Will I pass my finals?"
+        maxlength="200"
+        autocomplete="off"
+      >
+
+      <label for="category" class="category-label">
+        Choose your destiny:
+      </label>
+
+      <select id="category">
+        <option value="general">✦ General</option>
+        <option value="love">♡ Love</option>
+        <option value="school">✧ School</option>
+        <option value="career">☼ Career</option>
+      </select>
+
+      <button id="reveal-btn" type="button">
+        ✦ Reveal My Fortune ✦
+      </button>
+
+    </section>
+
+    <!-- Fortune Card -->
+    <section
+      id="fortune-card"
+      class="fortune-card"
+      aria-live="polite"
+      hidden
+    >
+
+      <div class="card-decoration">✦ ✧ ☾ ✧ ✦</div>
+
+      <div class="card-header">
+        <span id="card-symbol" class="card-symbol">✦</span>
+
+        <h3 id="fortune-title">
+          The Stars Speak
+        </h3>
+      </div>
+
+      <div class="question-display">
+        <span class="question-label">YOUR QUESTION</span>
+
+        <p id="question-echo"></p>
+      </div>
+
+      <div class="card-divider"></div>
+
+      <p id="fortune-message" class="fortune-message"></p>
+
+      <div class="card-bottom">✧ ☾ ✧</div>
+
+    </section>
+
+    <!-- Controls -->
+    <div class="action-buttons">
+
+      <button id="reset-btn" type="button">
+        Ask Another Question
+      </button>
+
+      <button
+        id="copy-btn"
+        class="secondary-btn"
+        type="button"
+        hidden
+      >
+        ✦ Copy Fortune
+      </button>
+
+      <button
+        id="history-btn"
+        class="secondary-btn"
+        type="button"
+        aria-expanded="false"
+      >
+        ◷ View History
+      </button>
+
+    </div>
+
+    <!-- History -->
+    <section id="history-panel" class="history-panel" hidden>
+
+      <h2>Your Previous Fortunes</h2>
+
+      <p class="history-subtitle">
+        A glimpse into what the stars have revealed...
+      </p>
+
+      <div id="history-list" class="history-list"></div>
+
+      <button
+        id="clear-history"
+        class="secondary-btn"
+        type="button"
+      >
+        Clear History
+      </button>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        ✦ The future is uncertain, but the stars have stories to tell. ✦
+      </p>
+      <p class="disclaimer">
+        A procedural writing machine created for entertainment.
+      </p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
